@@ -1,0 +1,88 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "trend",
+  "position": {
+    "x": 20,
+    "y": 115,
+    "width": 1240,
+    "height": 300,
+    "z": 0,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "national_month"
+                    }
+                  },
+                  "Property": "month"
+                }
+              },
+              "queryRef": "national_month.month"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "national_month"
+                    }
+                  },
+                  "Property": "Within 4h %"
+                }
+              },
+              "queryRef": "national_month.Within 4h %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "national_month"
+                    }
+                  },
+                  "Property": "Major A&E within 4h %"
+                }
+              },
+              "queryRef": "national_month.Major A&E within 4h %"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'% seen within 4 hours'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

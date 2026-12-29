@@ -1,0 +1,97 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "table",
+  "position": {
+    "x": 540,
+    "y": 20,
+    "width": 720,
+    "height": 680,
+    "z": 0,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "trust_month"
+                    }
+                  },
+                  "Property": "trust"
+                }
+              },
+              "queryRef": "trust_month.trust"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "trust_month"
+                    }
+                  },
+                  "Property": "region"
+                }
+              },
+              "queryRef": "trust_month.region"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "trust_month"
+                    }
+                  },
+                  "Property": "Trust within 4h %"
+                }
+              },
+              "queryRef": "trust_month.Trust within 4h %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "trust_month"
+                    }
+                  },
+                  "Property": "Trust 12h waits"
+                }
+              },
+              "queryRef": "trust_month.Trust 12h waits"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Trusts (major A&E)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+table trust_month
+
+	measure 'Trust within 4h %' = DIVIDE(SUM(trust_month[within_4h]), SUM(trust_month[attendances])) * 100
+		formatString: 0.0
+
+	measure 'Trust 12h waits' = SUM(trust_month[waits_12h])
+		formatString: #,0
+
+	column month
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: month
+
+	column trust
+		dataType: string
+		summarizeBy: none
+		sourceColumn: trust
+
+	column region
+		dataType: string
+		summarizeBy: none
+		sourceColumn: region
+
+	column attendances
+		dataType: double
+		summarizeBy: none
+		sourceColumn: attendances
+
+	column within_4h
+		dataType: double
+		summarizeBy: none
+		sourceColumn: within_4h
+
+	column waits_12h
+		dataType: double
+		summarizeBy: none
+		sourceColumn: waits_12h
+
+	partition trust_month = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/ragul-varadharajan/nhs-ae-waiting-times/main/data/clean/trust_month.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source),
+				    Typed = Table.TransformColumnTypes(Headers, {{"month", type date}, {"trust", type text}, {"region", type text}, {"attendances", type number}, {"within_4h", type number}, {"waits_12h", type number}}, "en-US")
+				in
+				    Typed
