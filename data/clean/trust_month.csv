@@ -1,0 +1,724 @@
+month,trust,region,attendances,within_4h,waits_12h
+2026-04-01,Manchester University NHS Foundation Trust,North West,29832,19795,97
+2026-04-01,South Tyneside and Sunderland NHS Foundation Trust,North East and Yorkshire,11601,7363,1
+2026-04-01,University Hospitals Dorset NHS Foundation Trust,South West,15796,9448,573
+2026-04-01,Isle of Wight NHS Trust,South East,4419,2929,290
+2026-04-01,Barts Health NHS Trust,London,25673,16190,1161
+2026-04-01,London North West University Healthcare NHS Trust,London,13564,8031,525
+2026-04-01,Royal Surrey NHS Foundation Trust,South East,7523,4976,6
+2026-04-01,Bristol NHS Foundation Trust,South West,15738,10686,371
+2026-04-01,Torbay and South Devon NHS Foundation Trust,South West,6582,3009,96
+2026-04-01,Bradford Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,9265,6940,124
+2026-04-01,Mid and South Essex NHS Foundation Trust,East of England,27547,18550,879
+2026-04-01,Royal Free London NHS Foundation Trust,London,28104,20822,1795
+2026-04-01,The Hillingdon Hospitals NHS Foundation Trust,London,5234,3065,14
+2026-04-01,Kingston and Richmond NHS Foundation Trust,London,7049,4064,383
+2026-04-01,Dorset County Hospital NHS Foundation Trust,South West,5195,3163,43
+2026-04-01,Walsall Healthcare NHS Trust,Midlands,9804,7716,96
+2026-04-01,Wirral University Teaching Hospital NHS Foundation Trust,North West,8376,4183,735
+2026-04-01,Mersey and West Lancashire Teaching Hospitals NHS Trust,North West,17604,11164,471
+2026-04-01,Alder Hey Children's NHS Foundation Trust,North West,6060,5286,0
+2026-04-01,Mid Cheshire Hospitals NHS Foundation Trust,North West,7156,3781,587
+2026-04-01,Bedfordshire Hospitals NHS Foundation Trust,East of England,17379,11428,23
+2026-04-01,York and Scarborough Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,11456,7122,77
+2026-04-01,Harrogate and District NHS Foundation Trust,North East and Yorkshire,5426,3896,6
+2026-04-01,Airedale NHS Foundation Trust,North East and Yorkshire,6244,3907,348
+2026-04-01,Sheffield Children's NHS Foundation Trust,North East and Yorkshire,4868,4603,0
+2026-04-01,"The Queen Elizabeth Hospital, King's Lynn, NHS Foundation Trust",East of England,6998,4093,176
+2026-04-01,Royal United Hospitals Bath NHS Foundation Trust,South West,8971,5473,58
+2026-04-01,Milton Keynes University Hospital NHS Foundation Trust,East of England,9126,4909,0
+2026-04-01,East Suffolk and North Essex NHS Foundation Trust,East of England,11310,6670,413
+2026-04-01,Frimley Health NHS Foundation Trust,South East,22326,14398,732
+2026-04-01,Royal Cornwall Hospitals NHS Trust,South West,6750,3253,581
+2026-04-01,Liverpool University Hospitals NHS Foundation Trust,North West,16997,8926,1279
+2026-04-01,"Barking, Havering and Redbridge University Hospitals NHS Trust",London,13442,8041,546
+2026-04-01,Barnsley Hospital NHS Foundation Trust,North East and Yorkshire,9392,7561,26
+2026-04-01,The Rotherham NHS Foundation Trust,North East and Yorkshire,9703,7027,4
+2026-04-01,Chesterfield Royal Hospital NHS Foundation Trust,Midlands,7733,4415,136
+2026-04-01,North West Anglia NHS Foundation Trust,East of England,15369,9959,782
+2026-04-01,James Paget University Hospitals NHS Foundation Trust,East of England,7901,5338,276
+2026-04-01,West Suffolk NHS Foundation Trust,East of England,8169,5880,423
+2026-04-01,Cambridge University Hospitals NHS Foundation Trust,East of England,11540,6367,446
+2026-04-01,Somerset NHS Foundation Trust,South West,11684,6322,96
+2026-04-01,Royal Devon University Healthcare NHS Foundation Trust,South West,14009,8003,256
+2026-04-01,University Hospital Southampton NHS Foundation Trust,South East,11547,7805,11
+2026-04-01,Sheffield Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,9410,5084,7
+2026-04-01,Portsmouth Hospitals University NHS Trust,South East,12545,8238,1038
+2026-04-01,Royal Berkshire NHS Foundation Trust,South East,12536,8287,16
+2026-04-01,Guy's and St Thomas' NHS Foundation Trust,London,10427,6640,61
+2026-04-01,Lewisham and Greenwich NHS Trust,London,15928,8455,466
+2026-04-01,Croydon Health Services NHS Trust,London,13177,8611,709
+2026-04-01,St George's University Hospitals NHS Foundation Trust,London,9077,6689,467
+2026-04-01,South Warwickshire University NHS Foundation Trust,Midlands,8523,6546,35
+2026-04-01,University Hospitals of North Midlands NHS Trust,Midlands,15741,7867,835
+2026-04-01,Northern Lincolnshire and Goole NHS Foundation Trust,North East and Yorkshire,10268,5254,762
+2026-04-01,East Cheshire NHS Trust,North West,4479,2338,317
+2026-04-01,Countess of Chester Hospital NHS Foundation Trust,North West,5408,2874,726
+2026-04-01,King's College Hospital NHS Foundation Trust,London,15209,9037,617
+2026-04-01,Sherwood Forest Hospitals NHS Foundation Trust,Midlands,11236,6842,280
+2026-04-01,University Hospitals Plymouth NHS Trust,South West,8684,3424,304
+2026-04-01,University Hospitals Coventry and Warwickshire NHS Trust,Midlands,12679,7661,9
+2026-04-01,Whittington Health NHS Trust,London,9009,6701,213
+2026-04-01,The Royal Wolverhampton NHS Trust,Midlands,10936,7143,498
+2026-04-01,Wye Valley NHS Trust,Midlands,6113,3687,161
+2026-04-01,George Eliot Hospital NHS Trust,Midlands,7143,6232,170
+2026-04-01,Norfolk and Norwich University Hospitals NHS Foundation Trust,East of England,13090,9703,142
+2026-04-01,Northern Care Alliance NHS Foundation Trust,North West,26143,16938,1242
+2026-04-01,Bolton NHS Foundation Trust,North West,8158,4992,476
+2026-04-01,Tameside and Glossop Integrated Care NHS Foundation Trust,North West,8811,4913,724
+2026-04-01,Great Western Hospitals NHS Foundation Trust,South West,7088,3871,273
+2026-04-01,Hampshire Hospitals NHS Foundation Trust,South East,9888,4911,11
+2026-04-01,Dartford and Gravesham NHS Trust,South East,11594,8858,404
+2026-04-01,The Dudley Group NHS Foundation Trust,Midlands,10352,7780,207
+2026-04-01,North Cumbria Integrated Care NHS Foundation Trust,North East and Yorkshire,9182,4942,448
+2026-04-01,Kettering General Hospital NHS Foundation Trust,Midlands,10777,6888,644
+2026-04-01,Northampton General Hospital NHS Trust,Midlands,11019,7643,881
+2026-04-01,Salisbury NHS Foundation Trust,South West,5040,2925,135
+2026-04-01,Doncaster and Bassetlaw Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,14041,9434,239
+2026-04-01,Medway NHS Foundation Trust,South East,9498,6255,805
+2026-04-01,Birmingham Women's and Children's NHS Foundation Trust,Midlands,4660,3772,1
+2026-04-01,Chelsea and Westminster Hospital NHS Foundation Trust,London,20269,14644,34
+2026-04-01,The Princess Alexandra Hospital NHS Trust,East of England,8889,6776,168
+2026-04-01,Homerton Healthcare NHS Foundation Trust,London,11100,8829,32
+2026-04-01,Gateshead Health NHS Foundation Trust,North East and Yorkshire,5427,3171,0
+2026-04-01,Leeds Teaching Hospitals NHS Trust,North East and Yorkshire,18005,11785,400
+2026-04-01,"Wrightington, Wigan and Leigh Teaching Hospitals NHS Foundation Trust",North West,6399,3456,321
+2026-04-01,University Hospitals Birmingham NHS Foundation Trust,Midlands,34005,20603,2279
+2026-04-01,University College London Hospitals NHS Foundation Trust,London,13708,10932,56
+2026-04-01,The Newcastle upon Tyne Hospitals NHS Foundation Trust,North East and Yorkshire,11707,7136,7
+2026-04-01,Gloucestershire Hospitals NHS Foundation Trust,South West,13819,8973,487
+2026-04-01,Northumbria Healthcare NHS Foundation Trust,North East and Yorkshire,10348,8204,0
+2026-04-01,University Hospitals of Derby and Burton NHS Foundation Trust,Midlands,21785,11983,749
+2026-04-01,Oxford University Hospitals NHS Foundation Trust,South East,13916,10553,3
+2026-04-01,Ashford and St Peter's Hospitals NHS Foundation Trust,South East,7563,4046,368
+2026-04-01,Surrey and Sussex Healthcare NHS Trust,South East,9588,5833,573
+2026-04-01,South Tees Hospitals NHS Foundation Trust,North East and Yorkshire,7320,3613,31
+2026-04-01,University Hospitals of Morecambe Bay NHS Foundation Trust,North West,8830,4849,615
+2026-04-01,North Bristol NHS Trust,South West,9301,6093,183
+2026-04-01,Epsom and St Helier University Hospitals NHS Trust,London,10344,6994,717
+2026-04-01,East Kent Hospitals University NHS Foundation Trust,South East,13335,7679,1050
+2026-04-01,North Tees and Hartlepool NHS Foundation Trust,North East and Yorkshire,4910,2683,2
+2026-04-01,Hull University Teaching Hospitals NHS Trust,North East and Yorkshire,9908,5355,287
+2026-04-01,United Lincolnshire Teaching Hospitals NHS Trust,Midlands,18091,13857,819
+2026-04-01,University Hospitals of Leicester NHS Trust,Midlands,22769,14359,993
+2026-04-01,Maidstone and Tunbridge Wells NHS Trust,South East,19205,14762,261
+2026-04-01,West Hertfordshire Teaching Hospitals NHS Trust,East of England,8487,6602,19
+2026-04-01,East and North Hertfordshire Teaching NHS Trust,East of England,8679,4552,131
+2026-04-01,Stockport NHS Foundation Trust,North West,8238,5004,441
+2026-04-01,Worcestershire Acute Hospitals NHS Trust,Midlands,14067,7960,848
+2026-04-01,North Cheshire and Mersey NHS Foundation Trust,North West,7096,3904,756
+2026-04-01,Calderdale and Huddersfield NHS Foundation Trust,North East and Yorkshire,15596,13340,50
+2026-04-01,Nottingham University Hospitals NHS Trust,Midlands,12555,5611,819
+2026-04-01,East Sussex Healthcare NHS Trust,South East,11317,7908,150
+2026-04-01,Mid Yorkshire Teaching NHS Trust,North East and Yorkshire,16752,10608,356
+2026-04-01,Sandwell and West Birmingham Hospitals NHS Trust,Midlands,11301,6473,495
+2026-04-01,Blackpool Teaching Hospitals NHS Foundation Trust,North West,8948,5363,343
+2026-04-01,Lancashire Teaching Hospitals NHS Foundation Trust,North West,12271,7943,360
+2026-04-01,County Durham and Darlington NHS Foundation Trust,North East and Yorkshire,12517,7396,14
+2026-04-01,Buckinghamshire Healthcare NHS Trust,South East,8445,5430,258
+2026-04-01,East Lancashire Hospitals NHS Trust,North West,13969,9408,1084
+2026-04-01,The Shrewsbury and Telford Hospital NHS Trust,Midlands,11354,5578,1026
+2026-04-01,Imperial College Healthcare NHS Trust,London,11638,7057,0
+2026-04-01,University Hospitals Sussex NHS Foundation Trust,South East,28723,17930,900
+2026-05-01,Manchester University NHS Foundation Trust,North West,31000,19353,91
+2026-05-01,South Tyneside and Sunderland NHS Foundation Trust,North East and Yorkshire,12186,7858,0
+2026-05-01,University Hospitals Dorset NHS Foundation Trust,South West,15936,9708,410
+2026-05-01,Isle of Wight NHS Trust,South East,4444,3013,168
+2026-05-01,Barts Health NHS Trust,London,26667,16203,1157
+2026-05-01,London North West University Healthcare NHS Trust,London,14429,7522,553
+2026-05-01,Royal Surrey NHS Foundation Trust,South East,8042,5312,24
+2026-05-01,Bristol NHS Foundation Trust,South West,16484,11065,286
+2026-05-01,Torbay and South Devon NHS Foundation Trust,South West,7154,3316,138
+2026-05-01,Bradford Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,9325,6824,147
+2026-05-01,Mid and South Essex NHS Foundation Trust,East of England,27885,18634,867
+2026-05-01,Royal Free London NHS Foundation Trust,London,26795,18755,1862
+2026-05-01,The Hillingdon Hospitals NHS Foundation Trust,London,5812,3321,9
+2026-05-01,Kingston and Richmond NHS Foundation Trust,London,7296,3725,320
+2026-05-01,Dorset County Hospital NHS Foundation Trust,South West,5489,2877,85
+2026-05-01,Walsall Healthcare NHS Trust,Midlands,9873,7179,188
+2026-05-01,Wirral University Teaching Hospital NHS Foundation Trust,North West,8227,3956,858
+2026-05-01,Mersey and West Lancashire Teaching Hospitals NHS Trust,North West,18185,11314,493
+2026-05-01,Alder Hey Children's NHS Foundation Trust,North West,6425,5377,0
+2026-05-01,Mid Cheshire Hospitals NHS Foundation Trust,North West,7409,3450,539
+2026-05-01,Bedfordshire Hospitals NHS Foundation Trust,East of England,18436,11838,43
+2026-05-01,York and Scarborough Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,12406,6331,293
+2026-05-01,Harrogate and District NHS Foundation Trust,North East and Yorkshire,5373,3301,14
+2026-05-01,Airedale NHS Foundation Trust,North East and Yorkshire,6776,3915,287
+2026-05-01,Sheffield Children's NHS Foundation Trust,North East and Yorkshire,4960,4667,0
+2026-05-01,"The Queen Elizabeth Hospital, King's Lynn, NHS Foundation Trust",East of England,7164,4095,174
+2026-05-01,Royal United Hospitals Bath NHS Foundation Trust,South West,9451,5345,153
+2026-05-01,Milton Keynes University Hospital NHS Foundation Trust,East of England,9332,5097,0
+2026-05-01,East Suffolk and North Essex NHS Foundation Trust,East of England,11914,7187,511
+2026-05-01,Frimley Health NHS Foundation Trust,South East,24282,15200,756
+2026-05-01,Royal Cornwall Hospitals NHS Trust,South West,7291,3092,653
+2026-05-01,Liverpool University Hospitals NHS Foundation Trust,North West,17413,9103,1273
+2026-05-01,"Barking, Havering and Redbridge University Hospitals NHS Trust",London,14107,8322,617
+2026-05-01,Barnsley Hospital NHS Foundation Trust,North East and Yorkshire,9749,7481,27
+2026-05-01,The Rotherham NHS Foundation Trust,North East and Yorkshire,9881,6996,1
+2026-05-01,Chesterfield Royal Hospital NHS Foundation Trust,Midlands,6804,3323,200
+2026-05-01,North West Anglia NHS Foundation Trust,East of England,16079,9735,848
+2026-05-01,James Paget University Hospitals NHS Foundation Trust,East of England,8220,5407,281
+2026-05-01,West Suffolk NHS Foundation Trust,East of England,8328,5980,325
+2026-05-01,Cambridge University Hospitals NHS Foundation Trust,East of England,12024,6426,518
+2026-05-01,Somerset NHS Foundation Trust,South West,12516,6080,77
+2026-05-01,Royal Devon University Healthcare NHS Foundation Trust,South West,14848,8609,278
+2026-05-01,University Hospital Southampton NHS Foundation Trust,South East,12221,8123,16
+2026-05-01,Sheffield Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,9591,4525,7
+2026-05-01,Portsmouth Hospitals University NHS Trust,South East,13267,8467,1211
+2026-05-01,Royal Berkshire NHS Foundation Trust,South East,13319,8626,17
+2026-05-01,Guy's and St Thomas' NHS Foundation Trust,London,10870,6731,83
+2026-05-01,Lewisham and Greenwich NHS Trust,London,17205,8777,533
+2026-05-01,Croydon Health Services NHS Trust,London,13509,8394,676
+2026-05-01,St George's University Hospitals NHS Foundation Trust,London,9592,7035,575
+2026-05-01,South Warwickshire University NHS Foundation Trust,Midlands,8876,6398,127
+2026-05-01,University Hospitals of North Midlands NHS Trust,Midlands,16310,8088,821
+2026-05-01,Northern Lincolnshire and Goole NHS Foundation Trust,North East and Yorkshire,10806,5338,787
+2026-05-01,East Cheshire NHS Trust,North West,4814,2343,328
+2026-05-01,Countess of Chester Hospital NHS Foundation Trust,North West,5637,2979,569
+2026-05-01,King's College Hospital NHS Foundation Trust,London,15782,8737,867
+2026-05-01,Sherwood Forest Hospitals NHS Foundation Trust,Midlands,11630,6164,225
+2026-05-01,University Hospitals Plymouth NHS Trust,South West,8950,3231,396
+2026-05-01,University Hospitals Coventry and Warwickshire NHS Trust,Midlands,13511,8069,8
+2026-05-01,Whittington Health NHS Trust,London,9685,7054,196
+2026-05-01,The Royal Wolverhampton NHS Trust,Midlands,11575,7556,664
+2026-05-01,Wye Valley NHS Trust,Midlands,6375,3654,174
+2026-05-01,George Eliot Hospital NHS Trust,Midlands,7575,6553,103
+2026-05-01,Norfolk and Norwich University Hospitals NHS Foundation Trust,East of England,13719,9665,270
+2026-05-01,Northern Care Alliance NHS Foundation Trust,North West,27206,17818,1251
+2026-05-01,Bolton NHS Foundation Trust,North West,8757,4947,516
+2026-05-01,Tameside and Glossop Integrated Care NHS Foundation Trust,North West,9388,4982,580
+2026-05-01,Great Western Hospitals NHS Foundation Trust,South West,7828,4265,443
+2026-05-01,Hampshire Hospitals NHS Foundation Trust,South East,10007,4607,33
+2026-05-01,Dartford and Gravesham NHS Trust,South East,11706,8908,409
+2026-05-01,The Dudley Group NHS Foundation Trust,Midlands,10412,7655,327
+2026-05-01,North Cumbria Integrated Care NHS Foundation Trust,North East and Yorkshire,9477,5462,355
+2026-05-01,Kettering General Hospital NHS Foundation Trust,Midlands,10941,7043,773
+2026-05-01,Northampton General Hospital NHS Trust,Midlands,11247,7556,833
+2026-05-01,Salisbury NHS Foundation Trust,South West,4898,2855,213
+2026-05-01,Doncaster and Bassetlaw Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,14560,9122,177
+2026-05-01,Medway NHS Foundation Trust,South East,9956,6780,845
+2026-05-01,Birmingham Women's and Children's NHS Foundation Trust,Midlands,5133,4421,0
+2026-05-01,Chelsea and Westminster Hospital NHS Foundation Trust,London,21488,15461,53
+2026-05-01,The Princess Alexandra Hospital NHS Trust,East of England,9139,6919,239
+2026-05-01,Homerton Healthcare NHS Foundation Trust,London,11679,9275,8
+2026-05-01,Gateshead Health NHS Foundation Trust,North East and Yorkshire,5864,3206,3
+2026-05-01,Leeds Teaching Hospitals NHS Trust,North East and Yorkshire,19182,11927,430
+2026-05-01,"Wrightington, Wigan and Leigh Teaching Hospitals NHS Foundation Trust",North West,6642,3595,179
+2026-05-01,University Hospitals Birmingham NHS Foundation Trust,Midlands,36269,21715,2620
+2026-05-01,University College London Hospitals NHS Foundation Trust,London,14155,11166,77
+2026-05-01,The Newcastle upon Tyne Hospitals NHS Foundation Trust,North East and Yorkshire,12691,7132,11
+2026-05-01,Gloucestershire Hospitals NHS Foundation Trust,South West,14498,9257,539
+2026-05-01,Northumbria Healthcare NHS Foundation Trust,North East and Yorkshire,10691,8449,0
+2026-05-01,University Hospitals of Derby and Burton NHS Foundation Trust,Midlands,23104,13031,538
+2026-05-01,Oxford University Hospitals NHS Foundation Trust,South East,14801,10658,10
+2026-05-01,Ashford and St Peter's Hospitals NHS Foundation Trust,South East,7954,3805,432
+2026-05-01,Surrey and Sussex Healthcare NHS Trust,South East,10252,6007,657
+2026-05-01,South Tees Hospitals NHS Foundation Trust,North East and Yorkshire,7446,4034,10
+2026-05-01,University Hospitals of Morecambe Bay NHS Foundation Trust,North West,9436,5487,599
+2026-05-01,North Bristol NHS Trust,South West,9890,6311,301
+2026-05-01,Epsom and St Helier University Hospitals NHS Trust,London,10226,5804,818
+2026-05-01,East Kent Hospitals University NHS Foundation Trust,South East,14083,8041,981
+2026-05-01,North Tees and Hartlepool NHS Foundation Trust,North East and Yorkshire,5073,2641,1
+2026-05-01,Hull University Teaching Hospitals NHS Trust,North East and Yorkshire,10192,4863,459
+2026-05-01,United Lincolnshire Teaching Hospitals NHS Trust,Midlands,18995,13739,990
+2026-05-01,University Hospitals of Leicester NHS Trust,Midlands,23718,14343,965
+2026-05-01,Maidstone and Tunbridge Wells NHS Trust,South East,19921,15680,287
+2026-05-01,West Hertfordshire Teaching Hospitals NHS Trust,East of England,8572,6355,30
+2026-05-01,East and North Hertfordshire Teaching NHS Trust,East of England,9263,4646,158
+2026-05-01,Stockport NHS Foundation Trust,North West,8681,5140,180
+2026-05-01,Worcestershire Acute Hospitals NHS Trust,Midlands,14882,8942,915
+2026-05-01,North Cheshire and Mersey NHS Foundation Trust,North West,7314,3965,770
+2026-05-01,Calderdale and Huddersfield NHS Foundation Trust,North East and Yorkshire,16449,13728,28
+2026-05-01,Nottingham University Hospitals NHS Trust,Midlands,13270,5707,1142
+2026-05-01,East Sussex Healthcare NHS Trust,South East,11707,7464,183
+2026-05-01,Mid Yorkshire Teaching NHS Trust,North East and Yorkshire,17134,10768,576
+2026-05-01,Sandwell and West Birmingham Hospitals NHS Trust,Midlands,12139,7167,269
+2026-05-01,Blackpool Teaching Hospitals NHS Foundation Trust,North West,8966,5161,313
+2026-05-01,Lancashire Teaching Hospitals NHS Foundation Trust,North West,13056,8298,403
+2026-05-01,County Durham and Darlington NHS Foundation Trust,North East and Yorkshire,13106,7907,18
+2026-05-01,Buckinghamshire Healthcare NHS Trust,South East,9955,5918,137
+2026-05-01,East Lancashire Hospitals NHS Trust,North West,14439,9740,1112
+2026-05-01,The Shrewsbury and Telford Hospital NHS Trust,Midlands,11572,5190,949
+2026-05-01,Imperial College Healthcare NHS Trust,London,12311,7466,0
+2026-05-01,University Hospitals Sussex NHS Foundation Trust,South East,30388,18631,890
+2026-06-01,Manchester University NHS Foundation Trust,North West,31405,18814,103
+2026-06-01,South Tyneside and Sunderland NHS Foundation Trust,North East and Yorkshire,12949,7835,1
+2026-06-01,University Hospitals Dorset NHS Foundation Trust,South West,15936,9847,399
+2026-06-01,Isle of Wight NHS Trust,South East,4270,2854,251
+2026-06-01,Barts Health NHS Trust,London,26847,16309,1112
+2026-06-01,London North West University Healthcare NHS Trust,London,14313,7861,473
+2026-06-01,Royal Surrey NHS Foundation Trust,South East,7724,5170,13
+2026-06-01,Bristol NHS Foundation Trust,South West,16168,10697,498
+2026-06-01,Torbay and South Devon NHS Foundation Trust,South West,7215,3489,140
+2026-06-01,Bradford Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,9476,6798,195
+2026-06-01,Mid and South Essex NHS Foundation Trust,East of England,28161,18662,1086
+2026-06-01,Royal Free London NHS Foundation Trust,London,27050,19045,1778
+2026-06-01,The Hillingdon Hospitals NHS Foundation Trust,London,5581,3100,48
+2026-06-01,Kingston and Richmond NHS Foundation Trust,London,7299,3343,563
+2026-06-01,Dorset County Hospital NHS Foundation Trust,South West,5409,2896,61
+2026-06-01,Walsall Healthcare NHS Trust,Midlands,10015,7724,94
+2026-06-01,Wirral University Teaching Hospital NHS Foundation Trust,North West,8388,4070,705
+2026-06-01,Mersey and West Lancashire Teaching Hospitals NHS Trust,North West,18034,11188,403
+2026-06-01,Alder Hey Children's NHS Foundation Trust,North West,6141,5044,0
+2026-06-01,Mid Cheshire Hospitals NHS Foundation Trust,North West,7190,3323,743
+2026-06-01,Bedfordshire Hospitals NHS Foundation Trust,East of England,18544,11600,70
+2026-06-01,York and Scarborough Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,12858,6790,288
+2026-06-01,Harrogate and District NHS Foundation Trust,North East and Yorkshire,5781,3641,11
+2026-06-01,Airedale NHS Foundation Trust,North East and Yorkshire,6877,3955,203
+2026-06-01,Sheffield Children's NHS Foundation Trust,North East and Yorkshire,5101,4634,0
+2026-06-01,"The Queen Elizabeth Hospital, King's Lynn, NHS Foundation Trust",East of England,6692,3637,149
+2026-06-01,Royal United Hospitals Bath NHS Foundation Trust,South West,9040,5221,135
+2026-06-01,Milton Keynes University Hospital NHS Foundation Trust,East of England,9445,4997,0
+2026-06-01,East Suffolk and North Essex NHS Foundation Trust,East of England,11828,6892,615
+2026-06-01,Frimley Health NHS Foundation Trust,South East,22940,14199,611
+2026-06-01,Royal Cornwall Hospitals NHS Trust,South West,7365,3040,620
+2026-06-01,Liverpool University Hospitals NHS Foundation Trust,North West,16947,8515,1229
+2026-06-01,"Barking, Havering and Redbridge University Hospitals NHS Trust",London,13771,7924,659
+2026-06-01,Barnsley Hospital NHS Foundation Trust,North East and Yorkshire,10151,7692,20
+2026-06-01,The Rotherham NHS Foundation Trust,North East and Yorkshire,10194,6890,3
+2026-06-01,Chesterfield Royal Hospital NHS Foundation Trust,Midlands,7043,3406,196
+2026-06-01,North West Anglia NHS Foundation Trust,East of England,15797,10034,762
+2026-06-01,James Paget University Hospitals NHS Foundation Trust,East of England,7715,5144,311
+2026-06-01,West Suffolk NHS Foundation Trust,East of England,8293,5921,348
+2026-06-01,Cambridge University Hospitals NHS Foundation Trust,East of England,12321,6580,445
+2026-06-01,Somerset NHS Foundation Trust,South West,12096,5988,109
+2026-06-01,Royal Devon University Healthcare NHS Foundation Trust,South West,14773,7866,256
+2026-06-01,University Hospital Southampton NHS Foundation Trust,South East,11607,7498,22
+2026-06-01,Sheffield Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,9491,5094,18
+2026-06-01,Portsmouth Hospitals University NHS Trust,South East,13485,8166,1112
+2026-06-01,Royal Berkshire NHS Foundation Trust,South East,12788,8354,47
+2026-06-01,Guy's and St Thomas' NHS Foundation Trust,London,10541,6253,80
+2026-06-01,Lewisham and Greenwich NHS Trust,London,16456,8286,582
+2026-06-01,Croydon Health Services NHS Trust,London,13584,8320,601
+2026-06-01,St George's University Hospitals NHS Foundation Trust,London,9515,6433,418
+2026-06-01,South Warwickshire University NHS Foundation Trust,Midlands,8845,6730,88
+2026-06-01,University Hospitals of North Midlands NHS Trust,Midlands,16447,8118,909
+2026-06-01,Northern Lincolnshire and Goole NHS Foundation Trust,North East and Yorkshire,10862,5429,729
+2026-06-01,East Cheshire NHS Trust,North West,4739,2404,389
+2026-06-01,Countess of Chester Hospital NHS Foundation Trust,North West,5734,3081,671
+2026-06-01,King's College Hospital NHS Foundation Trust,London,15687,8752,702
+2026-06-01,Sherwood Forest Hospitals NHS Foundation Trust,Midlands,11647,6215,391
+2026-06-01,University Hospitals Plymouth NHS Trust,South West,8899,3113,322
+2026-06-01,University Hospitals Coventry and Warwickshire NHS Trust,Midlands,13134,7918,18
+2026-06-01,Whittington Health NHS Trust,London,9439,6601,276
+2026-06-01,The Royal Wolverhampton NHS Trust,Midlands,11508,7559,744
+2026-06-01,Wye Valley NHS Trust,Midlands,6595,3713,178
+2026-06-01,George Eliot Hospital NHS Trust,Midlands,7434,6433,259
+2026-06-01,Norfolk and Norwich University Hospitals NHS Foundation Trust,East of England,13789,9200,319
+2026-06-01,Northern Care Alliance NHS Foundation Trust,North West,27750,17399,1231
+2026-06-01,Bolton NHS Foundation Trust,North West,8817,4811,455
+2026-06-01,Tameside and Glossop Integrated Care NHS Foundation Trust,North West,9493,5154,447
+2026-06-01,Great Western Hospitals NHS Foundation Trust,South West,7808,4229,422
+2026-06-01,Hampshire Hospitals NHS Foundation Trust,South East,10028,5006,15
+2026-06-01,Dartford and Gravesham NHS Trust,South East,11659,9003,323
+2026-06-01,The Dudley Group NHS Foundation Trust,Midlands,10646,7355,175
+2026-06-01,North Cumbria Integrated Care NHS Foundation Trust,North East and Yorkshire,9169,5327,246
+2026-06-01,Kettering General Hospital NHS Foundation Trust,Midlands,10952,6850,644
+2026-06-01,Northampton General Hospital NHS Trust,Midlands,11200,7216,900
+2026-06-01,Salisbury NHS Foundation Trust,South West,5094,2563,219
+2026-06-01,Doncaster and Bassetlaw Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,14627,9284,246
+2026-06-01,Medway NHS Foundation Trust,South East,9800,6308,822
+2026-06-01,Birmingham Women's and Children's NHS Foundation Trust,Midlands,4991,4021,0
+2026-06-01,Chelsea and Westminster Hospital NHS Foundation Trust,London,21375,15080,50
+2026-06-01,The Princess Alexandra Hospital NHS Trust,East of England,9059,6579,318
+2026-06-01,Homerton Healthcare NHS Foundation Trust,London,11549,9270,24
+2026-06-01,Gateshead Health NHS Foundation Trust,North East and Yorkshire,5869,3509,5
+2026-06-01,Leeds Teaching Hospitals NHS Trust,North East and Yorkshire,19116,12113,452
+2026-06-01,"Wrightington, Wigan and Leigh Teaching Hospitals NHS Foundation Trust",North West,6734,3464,139
+2026-06-01,University Hospitals Birmingham NHS Foundation Trust,Midlands,35585,20633,2391
+2026-06-01,University College London Hospitals NHS Foundation Trust,London,14073,10734,153
+2026-06-01,The Newcastle upon Tyne Hospitals NHS Foundation Trust,North East and Yorkshire,12086,6844,20
+2026-06-01,Gloucestershire Hospitals NHS Foundation Trust,South West,14616,9109,472
+2026-06-01,Northumbria Healthcare NHS Foundation Trust,North East and Yorkshire,10864,8642,0
+2026-06-01,University Hospitals of Derby and Burton NHS Foundation Trust,Midlands,24291,13870,493
+2026-06-01,Oxford University Hospitals NHS Foundation Trust,South East,14836,10503,8
+2026-06-01,Ashford and St Peter's Hospitals NHS Foundation Trust,South East,7804,4376,409
+2026-06-01,Surrey and Sussex Healthcare NHS Trust,South East,10249,5856,606
+2026-06-01,South Tees Hospitals NHS Foundation Trust,North East and Yorkshire,7724,3990,3
+2026-06-01,University Hospitals of Morecambe Bay NHS Foundation Trust,North West,9350,5121,703
+2026-06-01,North Bristol NHS Trust,South West,9801,5619,554
+2026-06-01,Epsom and St Helier University Hospitals NHS Trust,London,10603,6695,758
+2026-06-01,East Kent Hospitals University NHS Foundation Trust,South East,14049,7922,1059
+2026-06-01,North Tees and Hartlepool NHS Foundation Trust,North East and Yorkshire,5083,2609,5
+2026-06-01,Hull University Teaching Hospitals NHS Trust,North East and Yorkshire,10403,4874,476
+2026-06-01,United Lincolnshire Teaching Hospitals NHS Trust,Midlands,17123,11887,1034
+2026-06-01,University Hospitals of Leicester NHS Trust,Midlands,23347,14366,831
+2026-06-01,Maidstone and Tunbridge Wells NHS Trust,South East,19815,15315,163
+2026-06-01,West Hertfordshire Teaching Hospitals NHS Trust,East of England,8135,6113,24
+2026-06-01,East and North Hertfordshire Teaching NHS Trust,East of England,9108,4824,170
+2026-06-01,Stockport NHS Foundation Trust,North West,8768,5255,210
+2026-06-01,Worcestershire Acute Hospitals NHS Trust,Midlands,15007,8306,689
+2026-06-01,North Cheshire and Mersey NHS Foundation Trust,North West,7381,4060,916
+2026-06-01,Calderdale and Huddersfield NHS Foundation Trust,North East and Yorkshire,16902,14682,11
+2026-06-01,Nottingham University Hospitals NHS Trust,Midlands,12935,5573,1067
+2026-06-01,East Sussex Healthcare NHS Trust,South East,11837,7931,231
+2026-06-01,Mid Yorkshire Teaching NHS Trust,North East and Yorkshire,17751,11111,274
+2026-06-01,Sandwell and West Birmingham Hospitals NHS Trust,Midlands,11981,6711,231
+2026-06-01,Blackpool Teaching Hospitals NHS Foundation Trust,North West,9174,4998,313
+2026-06-01,Lancashire Teaching Hospitals NHS Foundation Trust,North West,13060,8851,336
+2026-06-01,County Durham and Darlington NHS Foundation Trust,North East and Yorkshire,13012,7050,31
+2026-06-01,Buckinghamshire Healthcare NHS Trust,South East,10093,6167,263
+2026-06-01,East Lancashire Hospitals NHS Trust,North West,14344,9519,755
+2026-06-01,The Shrewsbury and Telford Hospital NHS Trust,Midlands,11834,5185,1171
+2026-06-01,Imperial College Healthcare NHS Trust,London,12478,7300,0
+2026-06-01,University Hospitals Sussex NHS Foundation Trust,South East,29995,18256,922
+2026-07-01,Manchester University NHS Foundation Trust,North West,30752,19695,86
+2026-07-01,South Tyneside and Sunderland NHS Foundation Trust,North East and Yorkshire,12904,8091,0
+2026-07-01,University Hospitals Dorset NHS Foundation Trust,South West,16317,10486,373
+2026-07-01,Isle of Wight NHS Trust,South East,4593,3145,121
+2026-07-01,Barts Health NHS Trust,London,27454,17066,1169
+2026-07-01,London North West University Healthcare NHS Trust,London,14527,7598,413
+2026-07-01,Royal Surrey NHS Foundation Trust,South East,7898,5622,0
+2026-07-01,Bristol NHS Foundation Trust,South West,26582,17527,682
+2026-07-01,Torbay and South Devon NHS Foundation Trust,South West,7348,3628,164
+2026-07-01,Bradford Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,9350,6648,143
+2026-07-01,Mid and South Essex NHS Foundation Trust,East of England,28885,18116,1203
+2026-07-01,Royal Free London NHS Foundation Trust,London,26761,18817,1996
+2026-07-01,The Hillingdon Hospitals NHS Foundation Trust,London,5639,3332,27
+2026-07-01,Kingston and Richmond NHS Foundation Trust,London,7230,3402,381
+2026-07-01,Dorset County Hospital NHS Foundation Trust,South West,5592,3402,45
+2026-07-01,Walsall Healthcare NHS Trust,Midlands,10476,7553,215
+2026-07-01,Wirral University Teaching Hospital NHS Foundation Trust,North West,8631,3971,575
+2026-07-01,Mersey and West Lancashire Teaching Hospitals NHS Trust,North West,18175,11287,503
+2026-07-01,Alder Hey Children's NHS Foundation Trust,North West,5798,5145,0
+2026-07-01,Mid Cheshire Hospitals NHS Foundation Trust,North West,7393,3716,513
+2026-07-01,Bedfordshire Hospitals NHS Foundation Trust,East of England,19124,12148,32
+2026-07-01,York and Scarborough Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,13730,6892,177
+2026-07-01,Harrogate and District NHS Foundation Trust,North East and Yorkshire,5681,3619,7
+2026-07-01,Airedale NHS Foundation Trust,North East and Yorkshire,6943,4015,183
+2026-07-01,Sheffield Children's NHS Foundation Trust,North East and Yorkshire,4860,4442,0
+2026-07-01,"The Queen Elizabeth Hospital, King's Lynn, NHS Foundation Trust",East of England,7008,4103,92
+2026-07-01,Royal United Hospitals Bath NHS Foundation Trust,South West,9191,5161,249
+2026-07-01,Milton Keynes University Hospital NHS Foundation Trust,East of England,9629,4746,0
+2026-07-01,East Suffolk and North Essex NHS Foundation Trust,East of England,12642,7340,448
+2026-07-01,Frimley Health NHS Foundation Trust,South East,24005,14568,538
+2026-07-01,Royal Cornwall Hospitals NHS Trust,South West,8176,3543,573
+2026-07-01,Liverpool University Hospitals NHS Foundation Trust,North West,17747,8963,1057
+2026-07-01,"Barking, Havering and Redbridge University Hospitals NHS Trust",London,14061,8568,572
+2026-07-01,Barnsley Hospital NHS Foundation Trust,North East and Yorkshire,10287,7635,14
+2026-07-01,The Rotherham NHS Foundation Trust,North East and Yorkshire,10280,7189,14
+2026-07-01,Chesterfield Royal Hospital NHS Foundation Trust,Midlands,7163,3291,208
+2026-07-01,North West Anglia NHS Foundation Trust,East of England,18104,11045,772
+2026-07-01,James Paget University Hospitals NHS Foundation Trust,East of England,8280,5183,423
+2026-07-01,West Suffolk NHS Foundation Trust,East of England,8640,5695,397
+2026-07-01,Cambridge University Hospitals NHS Foundation Trust,East of England,11959,6441,352
+2026-07-01,Somerset NHS Foundation Trust,South West,12897,6792,40
+2026-07-01,Royal Devon University Healthcare NHS Foundation Trust,South West,15475,8264,222
+2026-07-01,University Hospital Southampton NHS Foundation Trust,South East,11858,7940,18
+2026-07-01,Sheffield Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,9796,4792,2
+2026-07-01,Portsmouth Hospitals University NHS Trust,South East,13515,8395,1191
+2026-07-01,Royal Berkshire NHS Foundation Trust,South East,12733,8597,17
+2026-07-01,Guy's and St Thomas' NHS Foundation Trust,London,10902,6708,95
+2026-07-01,Lewisham and Greenwich NHS Trust,London,16455,7348,769
+2026-07-01,Croydon Health Services NHS Trust,London,13618,8181,644
+2026-07-01,St George's University Hospitals NHS Foundation Trust,London,9713,7010,341
+2026-07-01,South Warwickshire University NHS Foundation Trust,Midlands,8707,6434,51
+2026-07-01,University Hospitals of North Midlands NHS Trust,Midlands,16449,8183,727
+2026-07-01,Northern Lincolnshire and Goole NHS Foundation Trust,North East and Yorkshire,11147,5595,890
+2026-07-01,East Cheshire NHS Trust,North West,4764,2516,306
+2026-07-01,Countess of Chester Hospital NHS Foundation Trust,North West,6079,3107,612
+2026-07-01,King's College Hospital NHS Foundation Trust,London,16136,8593,889
+2026-07-01,Sherwood Forest Hospitals NHS Foundation Trust,Midlands,12125,7511,217
+2026-07-01,University Hospitals Plymouth NHS Trust,South West,9411,3491,343
+2026-07-01,University Hospitals Coventry and Warwickshire NHS Trust,Midlands,13254,8167,22
+2026-07-01,Whittington Health NHS Trust,London,9719,6882,282
+2026-07-01,The Royal Wolverhampton NHS Trust,Midlands,12023,7799,811
+2026-07-01,Wye Valley NHS Trust,Midlands,6349,3740,126
+2026-07-01,George Eliot Hospital NHS Trust,Midlands,7469,6675,100
+2026-07-01,Norfolk and Norwich University Hospitals NHS Foundation Trust,East of England,14121,10182,186
+2026-07-01,Northern Care Alliance NHS Foundation Trust,North West,28053,17685,902
+2026-07-01,Bolton NHS Foundation Trust,North West,8591,5282,445
+2026-07-01,Tameside and Glossop Integrated Care NHS Foundation Trust,North West,9445,5216,474
+2026-07-01,Great Western Hospitals NHS Foundation Trust,South West,7759,4143,390
+2026-07-01,Hampshire Hospitals NHS Foundation Trust,South East,10368,4848,7
+2026-07-01,Dartford and Gravesham NHS Trust,South East,12051,8930,143
+2026-07-01,The Dudley Group NHS Foundation Trust,Midlands,10913,7649,90
+2026-07-01,North Cumbria Integrated Care NHS Foundation Trust,North East and Yorkshire,9427,5128,269
+2026-07-01,Kettering General Hospital NHS Foundation Trust,Midlands,11234,7180,712
+2026-07-01,Northampton General Hospital NHS Trust,Midlands,11493,7366,886
+2026-07-01,Salisbury NHS Foundation Trust,South West,5257,2660,136
+2026-07-01,Doncaster and Bassetlaw Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,14905,9777,180
+2026-07-01,Medway NHS Foundation Trust,South East,10469,6892,804
+2026-07-01,Birmingham Women's and Children's NHS Foundation Trust,Midlands,4528,3797,0
+2026-07-01,Chelsea and Westminster Hospital NHS Foundation Trust,London,21668,16034,74
+2026-07-01,The Princess Alexandra Hospital NHS Trust,East of England,9308,6722,282
+2026-07-01,Homerton Healthcare NHS Foundation Trust,London,11507,9098,23
+2026-07-01,Gateshead Health NHS Foundation Trust,North East and Yorkshire,5701,3652,3
+2026-07-01,Leeds Teaching Hospitals NHS Trust,North East and Yorkshire,19517,12148,581
+2026-07-01,"Wrightington, Wigan and Leigh Teaching Hospitals NHS Foundation Trust",North West,7080,3773,181
+2026-07-01,University Hospitals Birmingham NHS Foundation Trust,Midlands,35471,21772,2187
+2026-07-01,University College London Hospitals NHS Foundation Trust,London,14726,11183,184
+2026-07-01,The Newcastle upon Tyne Hospitals NHS Foundation Trust,North East and Yorkshire,12057,6977,3
+2026-07-01,Gloucestershire Hospitals NHS Foundation Trust,South West,15056,9991,197
+2026-07-01,Northumbria Healthcare NHS Foundation Trust,North East and Yorkshire,11136,9060,0
+2026-07-01,University Hospitals of Derby and Burton NHS Foundation Trust,Midlands,24837,14167,589
+2026-07-01,Oxford University Hospitals NHS Foundation Trust,South East,15001,10729,7
+2026-07-01,Ashford and St Peter's Hospitals NHS Foundation Trust,South East,7844,4742,507
+2026-07-01,Surrey and Sussex Healthcare NHS Trust,South East,10600,6041,428
+2026-07-01,South Tees Hospitals NHS Foundation Trust,North East and Yorkshire,7798,4558,3
+2026-07-01,University Hospitals of Morecambe Bay NHS Foundation Trust,North West,9652,5464,712
+2026-07-01,Epsom and St Helier University Hospitals NHS Trust,London,10657,6770,693
+2026-07-01,East Kent Hospitals University NHS Foundation Trust,South East,13584,7155,1074
+2026-07-01,North Tees and Hartlepool NHS Foundation Trust,North East and Yorkshire,5306,2184,7
+2026-07-01,Hull University Teaching Hospitals NHS Trust,North East and Yorkshire,10566,5266,172
+2026-07-01,United Lincolnshire Teaching Hospitals NHS Trust,Midlands,18237,12030,1217
+2026-07-01,University Hospitals of Leicester NHS Trust,Midlands,22400,13619,860
+2026-07-01,Maidstone and Tunbridge Wells NHS Trust,South East,20671,15048,324
+2026-07-01,West Hertfordshire Teaching Hospitals NHS Trust,East of England,8493,6394,26
+2026-07-01,East and North Hertfordshire Teaching NHS Trust,East of England,9252,5057,206
+2026-07-01,Stockport NHS Foundation Trust,North West,9003,5326,148
+2026-07-01,Worcestershire Acute Hospitals NHS Trust,Midlands,15328,8529,986
+2026-07-01,North Cheshire and Mersey NHS Foundation Trust,North West,7438,4242,841
+2026-07-01,Calderdale and Huddersfield NHS Foundation Trust,North East and Yorkshire,17089,14537,92
+2026-07-01,Nottingham University Hospitals NHS Trust,Midlands,13359,5976,771
+2026-07-01,East Sussex Healthcare NHS Trust,South East,12411,8334,246
+2026-07-01,Mid Yorkshire Teaching NHS Trust,North East and Yorkshire,17607,11062,255
+2026-07-01,Sandwell and West Birmingham Hospitals NHS Trust,Midlands,12286,7099,301
+2026-07-01,Blackpool Teaching Hospitals NHS Foundation Trust,North West,9286,5234,412
+2026-07-01,Lancashire Teaching Hospitals NHS Foundation Trust,North West,13121,9039,312
+2026-07-01,County Durham and Darlington NHS Foundation Trust,North East and Yorkshire,13244,7820,39
+2026-07-01,Buckinghamshire Healthcare NHS Trust,South East,9922,6407,194
+2026-07-01,East Lancashire Hospitals NHS Trust,North West,14366,9804,855
+2026-07-01,The Shrewsbury and Telford Hospital NHS Trust,Midlands,12003,5350,1300
+2026-07-01,Imperial College Healthcare NHS Trust,London,12485,7403,0
+2026-07-01,University Hospitals Sussex NHS Foundation Trust,South East,31045,18196,1090
+2026-08-01,Manchester University NHS Foundation Trust,North West,28152,17452,91
+2026-08-01,South Tyneside and Sunderland NHS Foundation Trust,North East and Yorkshire,12120,7858,0
+2026-08-01,University Hospitals Dorset NHS Foundation Trust,South West,16251,10220,135
+2026-08-01,Isle of Wight NHS Trust,South East,4660,3277,118
+2026-08-01,Barts Health NHS Trust,London,25241,15328,1189
+2026-08-01,London North West University Healthcare NHS Trust,London,13874,7208,585
+2026-08-01,Royal Surrey NHS Foundation Trust,South East,7449,4894,18
+2026-08-01,Bristol NHS Foundation Trust,South West,24619,17218,481
+2026-08-01,Torbay and South Devon NHS Foundation Trust,South West,7404,3602,166
+2026-08-01,Bradford Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,8727,6471,144
+2026-08-01,Mid and South Essex NHS Foundation Trust,East of England,27209,16899,1371
+2026-08-01,Royal Free London NHS Foundation Trust,London,25643,17980,1946
+2026-08-01,The Hillingdon Hospitals NHS Foundation Trust,London,5562,3323,15
+2026-08-01,Kingston and Richmond NHS Foundation Trust,London,6977,3272,462
+2026-08-01,Dorset County Hospital NHS Foundation Trust,South West,5545,3144,21
+2026-08-01,Walsall Healthcare NHS Trust,Midlands,9626,6629,162
+2026-08-01,Wirral University Teaching Hospital NHS Foundation Trust,North West,7611,3315,446
+2026-08-01,Mersey and West Lancashire Teaching Hospitals NHS Trust,North West,17290,10828,436
+2026-08-01,Alder Hey Children's NHS Foundation Trust,North West,4626,4134,0
+2026-08-01,Mid Cheshire Hospitals NHS Foundation Trust,North West,7136,3773,612
+2026-08-01,Bedfordshire Hospitals NHS Foundation Trust,East of England,17973,10709,13
+2026-08-01,York and Scarborough Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,12933,6411,116
+2026-08-01,Harrogate and District NHS Foundation Trust,North East and Yorkshire,5549,3799,0
+2026-08-01,Airedale NHS Foundation Trust,North East and Yorkshire,6520,3787,264
+2026-08-01,Sheffield Children's NHS Foundation Trust,North East and Yorkshire,3874,3576,0
+2026-08-01,"The Queen Elizabeth Hospital, King's Lynn, NHS Foundation Trust",East of England,6721,3781,151
+2026-08-01,Royal United Hospitals Bath NHS Foundation Trust,South West,8912,4989,114
+2026-08-01,Milton Keynes University Hospital NHS Foundation Trust,East of England,8818,4158,0
+2026-08-01,East Suffolk and North Essex NHS Foundation Trust,East of England,12281,7181,675
+2026-08-01,Frimley Health NHS Foundation Trust,South East,21615,12577,460
+2026-08-01,Royal Cornwall Hospitals NHS Trust,South West,8238,3816,571
+2026-08-01,Liverpool University Hospitals NHS Foundation Trust,North West,17088,8754,1027
+2026-08-01,"Barking, Havering and Redbridge University Hospitals NHS Trust",London,13214,8225,629
+2026-08-01,Barnsley Hospital NHS Foundation Trust,North East and Yorkshire,9448,7457,9
+2026-08-01,The Rotherham NHS Foundation Trust,North East and Yorkshire,9473,6797,2
+2026-08-01,Chesterfield Royal Hospital NHS Foundation Trust,Midlands,6580,3242,214
+2026-08-01,North West Anglia NHS Foundation Trust,East of England,17046,10638,663
+2026-08-01,James Paget University Hospitals NHS Foundation Trust,East of England,8159,5016,373
+2026-08-01,West Suffolk NHS Foundation Trust,East of England,8107,5921,327
+2026-08-01,Cambridge University Hospitals NHS Foundation Trust,East of England,11453,6429,396
+2026-08-01,Somerset NHS Foundation Trust,South West,12496,6877,32
+2026-08-01,Royal Devon University Healthcare NHS Foundation Trust,South West,15321,7995,200
+2026-08-01,University Hospital Southampton NHS Foundation Trust,South East,11558,7689,0
+2026-08-01,Sheffield Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,9312,4351,9
+2026-08-01,Portsmouth Hospitals University NHS Trust,South East,12872,7765,965
+2026-08-01,Royal Berkshire NHS Foundation Trust,South East,12113,7785,0
+2026-08-01,Guy's and St Thomas' NHS Foundation Trust,London,10514,6292,80
+2026-08-01,Lewisham and Greenwich NHS Trust,London,15343,7089,557
+2026-08-01,Croydon Health Services NHS Trust,London,12853,8113,594
+2026-08-01,St George's University Hospitals NHS Foundation Trust,London,9469,7094,399
+2026-08-01,South Warwickshire University NHS Foundation Trust,Midlands,8512,6040,121
+2026-08-01,University Hospitals of North Midlands NHS Trust,Midlands,15857,7642,675
+2026-08-01,Northern Lincolnshire and Goole NHS Foundation Trust,North East and Yorkshire,10381,5174,798
+2026-08-01,East Cheshire NHS Trust,North West,4483,2394,397
+2026-08-01,Countess of Chester Hospital NHS Foundation Trust,North West,5941,2956,628
+2026-08-01,King's College Hospital NHS Foundation Trust,London,15083,8347,460
+2026-08-01,Sherwood Forest Hospitals NHS Foundation Trust,Midlands,11204,6903,236
+2026-08-01,University Hospitals Plymouth NHS Trust,South West,8842,2971,341
+2026-08-01,University Hospitals Coventry and Warwickshire NHS Trust,Midlands,12771,7611,12
+2026-08-01,Whittington Health NHS Trust,London,9000,6444,170
+2026-08-01,The Royal Wolverhampton NHS Trust,Midlands,11154,7170,600
+2026-08-01,Wye Valley NHS Trust,Midlands,6338,3642,121
+2026-08-01,George Eliot Hospital NHS Trust,Midlands,7241,6135,330
+2026-08-01,Norfolk and Norwich University Hospitals NHS Foundation Trust,East of England,13608,9683,138
+2026-08-01,Northern Care Alliance NHS Foundation Trust,North West,25667,16165,794
+2026-08-01,Bolton NHS Foundation Trust,North West,7981,4302,470
+2026-08-01,Tameside and Glossop Integrated Care NHS Foundation Trust,North West,8845,4947,358
+2026-08-01,Great Western Hospitals NHS Foundation Trust,South West,7255,3591,281
+2026-08-01,Hampshire Hospitals NHS Foundation Trust,South East,9903,4743,18
+2026-08-01,Dartford and Gravesham NHS Trust,South East,11462,8466,479
+2026-08-01,The Dudley Group NHS Foundation Trust,Midlands,10231,6920,90
+2026-08-01,North Cumbria Integrated Care NHS Foundation Trust,North East and Yorkshire,8924,4548,259
+2026-08-01,Kettering General Hospital NHS Foundation Trust,Midlands,10565,6628,697
+2026-08-01,Northampton General Hospital NHS Trust,Midlands,10937,6767,848
+2026-08-01,Salisbury NHS Foundation Trust,South West,4951,2467,298
+2026-08-01,Doncaster and Bassetlaw Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,13785,9382,220
+2026-08-01,Medway NHS Foundation Trust,South East,9547,5923,695
+2026-08-01,Birmingham Women's and Children's NHS Foundation Trust,Midlands,3730,3444,1
+2026-08-01,Chelsea and Westminster Hospital NHS Foundation Trust,London,20296,15397,61
+2026-08-01,The Princess Alexandra Hospital NHS Trust,East of England,8711,6220,267
+2026-08-01,Homerton Healthcare NHS Foundation Trust,London,11151,9297,19
+2026-08-01,Gateshead Health NHS Foundation Trust,North East and Yorkshire,5393,3408,4
+2026-08-01,Leeds Teaching Hospitals NHS Trust,North East and Yorkshire,19156,12543,342
+2026-08-01,"Wrightington, Wigan and Leigh Teaching Hospitals NHS Foundation Trust",North West,6856,3385,235
+2026-08-01,University Hospitals Birmingham NHS Foundation Trust,Midlands,33685,19683,1990
+2026-08-01,University College London Hospitals NHS Foundation Trust,London,13573,10170,131
+2026-08-01,The Newcastle upon Tyne Hospitals NHS Foundation Trust,North East and Yorkshire,11810,6825,16
+2026-08-01,Gloucestershire Hospitals NHS Foundation Trust,South West,14185,9195,333
+2026-08-01,Northumbria Healthcare NHS Foundation Trust,North East and Yorkshire,10637,8612,0
+2026-08-01,University Hospitals of Derby and Burton NHS Foundation Trust,Midlands,21589,11503,334
+2026-08-01,Oxford University Hospitals NHS Foundation Trust,South East,14059,10643,6
+2026-08-01,Ashford and St Peter's Hospitals NHS Foundation Trust,South East,7469,4355,276
+2026-08-01,Surrey and Sussex Healthcare NHS Trust,South East,10271,5418,504
+2026-08-01,South Tees Hospitals NHS Foundation Trust,North East and Yorkshire,7645,3796,5
+2026-08-01,University Hospitals of Morecambe Bay NHS Foundation Trust,North West,9209,5373,666
+2026-08-01,Epsom and St Helier University Hospitals NHS Trust,London,10658,6813,647
+2026-08-01,East Kent Hospitals University NHS Foundation Trust,South East,13068,5926,1106
+2026-08-01,North Tees and Hartlepool NHS Foundation Trust,North East and Yorkshire,5028,2338,5
+2026-08-01,Hull University Teaching Hospitals NHS Trust,North East and Yorkshire,10084,4898,270
+2026-08-01,United Lincolnshire Teaching Hospitals NHS Trust,Midlands,17516,11759,945
+2026-08-01,University Hospitals of Leicester NHS Trust,Midlands,22359,13696,540
+2026-08-01,Maidstone and Tunbridge Wells NHS Trust,South East,20165,14874,272
+2026-08-01,West Hertfordshire Teaching Hospitals NHS Trust,East of England,8036,6292,23
+2026-08-01,East and North Hertfordshire Teaching NHS Trust,East of England,8854,4582,81
+2026-08-01,Stockport NHS Foundation Trust,North West,8338,5434,115
+2026-08-01,Worcestershire Acute Hospitals NHS Trust,Midlands,14853,7607,1072
+2026-08-01,North Cheshire and Mersey NHS Foundation Trust,North West,7046,3804,882
+2026-08-01,Calderdale and Huddersfield NHS Foundation Trust,North East and Yorkshire,15380,13214,70
+2026-08-01,Nottingham University Hospitals NHS Trust,Midlands,12682,5397,1015
+2026-08-01,East Sussex Healthcare NHS Trust,South East,12399,7862,288
+2026-08-01,Mid Yorkshire Teaching NHS Trust,North East and Yorkshire,16298,9907,156
+2026-08-01,Sandwell and West Birmingham Hospitals NHS Trust,Midlands,11707,6606,273
+2026-08-01,Blackpool Teaching Hospitals NHS Foundation Trust,North West,9053,4673,428
+2026-08-01,Lancashire Teaching Hospitals NHS Foundation Trust,North West,12585,8478,394
+2026-08-01,County Durham and Darlington NHS Foundation Trust,North East and Yorkshire,12333,7265,27
+2026-08-01,Buckinghamshire Healthcare NHS Trust,South East,9188,6281,134
+2026-08-01,East Lancashire Hospitals NHS Trust,North West,13548,8824,863
+2026-08-01,The Shrewsbury and Telford Hospital NHS Trust,Midlands,11181,4843,1399
+2026-08-01,Imperial College Healthcare NHS Trust,London,12210,7009,0
+2026-08-01,University Hospitals Sussex NHS Foundation Trust,South East,30088,16700,984
+2026-09-01,Manchester University NHS Foundation Trust,North West,31246,18513,81
+2026-09-01,South Tyneside and Sunderland NHS Foundation Trust,North East and Yorkshire,12593,7475,2
+2026-09-01,University Hospitals Dorset NHS Foundation Trust,South West,16401,10634,342
+2026-09-01,Isle of Wight NHS Trust,South East,4442,3195,110
+2026-09-01,Barts Health NHS Trust,London,27253,16611,1208
+2026-09-01,London North West University Healthcare NHS Trust,London,15095,7689,657
+2026-09-01,Royal Surrey NHS Foundation Trust,South East,7978,5178,24
+2026-09-01,Bristol NHS Foundation Trust,South West,26019,17631,620
+2026-09-01,Torbay and South Devon NHS Foundation Trust,South West,7380,4397,167
+2026-09-01,Bradford Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,9332,6849,215
+2026-09-01,Mid and South Essex NHS Foundation Trust,East of England,28628,17700,1371
+2026-09-01,Royal Free London NHS Foundation Trust,London,27627,19407,2031
+2026-09-01,The Hillingdon Hospitals NHS Foundation Trust,London,5219,3001,6
+2026-09-01,Kingston and Richmond NHS Foundation Trust,London,7544,3132,516
+2026-09-01,Dorset County Hospital NHS Foundation Trust,South West,5255,3185,70
+2026-09-01,Walsall Healthcare NHS Trust,Midlands,10508,7019,339
+2026-09-01,Wirral University Teaching Hospital NHS Foundation Trust,North West,8046,3494,498
+2026-09-01,Mersey and West Lancashire Teaching Hospitals NHS Trust,North West,18040,11330,439
+2026-09-01,Alder Hey Children's NHS Foundation Trust,North West,6240,5359,0
+2026-09-01,Mid Cheshire Hospitals NHS Foundation Trust,North West,7353,3657,607
+2026-09-01,Bedfordshire Hospitals NHS Foundation Trust,East of England,18509,11566,85
+2026-09-01,York and Scarborough Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,12536,6049,315
+2026-09-01,Harrogate and District NHS Foundation Trust,North East and Yorkshire,5599,3626,1
+2026-09-01,Airedale NHS Foundation Trust,North East and Yorkshire,6549,3945,181
+2026-09-01,Sheffield Children's NHS Foundation Trust,North East and Yorkshire,4643,4160,0
+2026-09-01,"The Queen Elizabeth Hospital, King's Lynn, NHS Foundation Trust",East of England,6636,3844,154
+2026-09-01,Royal United Hospitals Bath NHS Foundation Trust,South West,9425,5346,176
+2026-09-01,Milton Keynes University Hospital NHS Foundation Trust,East of England,9420,4770,2
+2026-09-01,East Suffolk and North Essex NHS Foundation Trust,East of England,12846,7552,858
+2026-09-01,Frimley Health NHS Foundation Trust,South East,23398,14648,599
+2026-09-01,Royal Cornwall Hospitals NHS Trust,South West,7435,3507,497
+2026-09-01,Liverpool University Hospitals NHS Foundation Trust,North West,17475,8384,1125
+2026-09-01,"Barking, Havering and Redbridge University Hospitals NHS Trust",London,14321,9013,568
+2026-09-01,Barnsley Hospital NHS Foundation Trust,North East and Yorkshire,10098,7197,109
+2026-09-01,The Rotherham NHS Foundation Trust,North East and Yorkshire,10045,6949,17
+2026-09-01,Chesterfield Royal Hospital NHS Foundation Trust,Midlands,6890,3540,180
+2026-09-01,North West Anglia NHS Foundation Trust,East of England,17985,10986,705
+2026-09-01,James Paget University Hospitals NHS Foundation Trust,East of England,7874,4655,423
+2026-09-01,West Suffolk NHS Foundation Trust,East of England,8324,6633,149
+2026-09-01,Cambridge University Hospitals NHS Foundation Trust,East of England,12085,6528,262
+2026-09-01,Somerset NHS Foundation Trust,South West,12302,6447,86
+2026-09-01,Royal Devon University Healthcare NHS Foundation Trust,South West,14759,7415,213
+2026-09-01,University Hospital Southampton NHS Foundation Trust,South East,12362,8411,14
+2026-09-01,Sheffield Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,9334,4463,8
+2026-09-01,Portsmouth Hospitals University NHS Trust,South East,13784,8297,1202
+2026-09-01,Royal Berkshire NHS Foundation Trust,South East,12872,8100,0
+2026-09-01,Guy's and St Thomas' NHS Foundation Trust,London,11004,6731,73
+2026-09-01,Lewisham and Greenwich NHS Trust,London,16492,7265,713
+2026-09-01,Croydon Health Services NHS Trust,London,13804,8710,626
+2026-09-01,St George's University Hospitals NHS Foundation Trust,London,10006,7127,287
+2026-09-01,South Warwickshire University NHS Foundation Trust,Midlands,8510,5738,190
+2026-09-01,University Hospitals of North Midlands NHS Trust,Midlands,15769,7131,640
+2026-09-01,Northern Lincolnshire and Goole NHS Foundation Trust,North East and Yorkshire,10716,5443,757
+2026-09-01,East Cheshire NHS Trust,North West,4753,2340,490
+2026-09-01,Countess of Chester Hospital NHS Foundation Trust,North West,5968,3004,768
+2026-09-01,King's College Hospital NHS Foundation Trust,London,16246,8415,692
+2026-09-01,Sherwood Forest Hospitals NHS Foundation Trust,Midlands,11265,7732,179
+2026-09-01,University Hospitals Plymouth NHS Trust,South West,9089,3293,588
+2026-09-01,University Hospitals Coventry and Warwickshire NHS Trust,Midlands,13154,7987,18
+2026-09-01,Whittington Health NHS Trust,London,9715,7009,278
+2026-09-01,The Royal Wolverhampton NHS Trust,Midlands,11706,7762,506
+2026-09-01,Wye Valley NHS Trust,Midlands,6436,3811,135
+2026-09-01,George Eliot Hospital NHS Trust,Midlands,7779,6527,354
+2026-09-01,Norfolk and Norwich University Hospitals NHS Foundation Trust,East of England,13687,9311,287
+2026-09-01,Northern Care Alliance NHS Foundation Trust,North West,27197,16734,1103
+2026-09-01,Bolton NHS Foundation Trust,North West,8873,4554,580
+2026-09-01,Tameside and Glossop Integrated Care NHS Foundation Trust,North West,9548,4801,681
+2026-09-01,Great Western Hospitals NHS Foundation Trust,South West,7991,4283,440
+2026-09-01,Hampshire Hospitals NHS Foundation Trust,South East,10050,4847,11
+2026-09-01,Dartford and Gravesham NHS Trust,South East,12375,9198,490
+2026-09-01,The Dudley Group NHS Foundation Trust,Midlands,10834,7938,155
+2026-09-01,North Cumbria Integrated Care NHS Foundation Trust,North East and Yorkshire,9184,4747,229
+2026-09-01,Kettering General Hospital NHS Foundation Trust,Midlands,11028,6689,743
+2026-09-01,Northampton General Hospital NHS Trust,Midlands,9611,5348,821
+2026-09-01,Salisbury NHS Foundation Trust,South West,5083,2562,235
+2026-09-01,Doncaster and Bassetlaw Teaching Hospitals NHS Foundation Trust,North East and Yorkshire,14439,9492,376
+2026-09-01,Medway NHS Foundation Trust,South East,10582,7375,413
+2026-09-01,Birmingham Women's and Children's NHS Foundation Trust,Midlands,4840,3592,3
+2026-09-01,Chelsea and Westminster Hospital NHS Foundation Trust,London,21929,15910,44
+2026-09-01,The Princess Alexandra Hospital NHS Trust,East of England,9234,6590,328
+2026-09-01,Homerton Healthcare NHS Foundation Trust,London,11472,9004,25
+2026-09-01,Gateshead Health NHS Foundation Trust,North East and Yorkshire,5605,3303,11
+2026-09-01,Leeds Teaching Hospitals NHS Trust,North East and Yorkshire,19869,12276,685
+2026-09-01,"Wrightington, Wigan and Leigh Teaching Hospitals NHS Foundation Trust",North West,7034,3056,238
+2026-09-01,University Hospitals Birmingham NHS Foundation Trust,Midlands,34437,19748,2085
+2026-09-01,University College London Hospitals NHS Foundation Trust,London,14600,10900,246
+2026-09-01,The Newcastle upon Tyne Hospitals NHS Foundation Trust,North East and Yorkshire,12694,7125,17
+2026-09-01,Gloucestershire Hospitals NHS Foundation Trust,South West,14773,9134,454
+2026-09-01,Northumbria Healthcare NHS Foundation Trust,North East and Yorkshire,10939,8595,0
+2026-09-01,University Hospitals of Derby and Burton NHS Foundation Trust,Midlands,22823,12301,794
+2026-09-01,Oxford University Hospitals NHS Foundation Trust,South East,15665,11573,8
+2026-09-01,Ashford and St Peter's Hospitals NHS Foundation Trust,South East,8078,4690,489
+2026-09-01,Surrey and Sussex Healthcare NHS Trust,South East,11041,5753,432
+2026-09-01,South Tees Hospitals NHS Foundation Trust,North East and Yorkshire,7575,3623,18
+2026-09-01,University Hospitals of Morecambe Bay NHS Foundation Trust,North West,9076,5468,532
+2026-09-01,Epsom and St Helier University Hospitals NHS Trust,London,11638,7829,743
+2026-09-01,East Kent Hospitals University NHS Foundation Trust,South East,13689,6974,1079
+2026-09-01,North Tees and Hartlepool NHS Foundation Trust,North East and Yorkshire,5103,2048,25
+2026-09-01,Hull University Teaching Hospitals NHS Trust,North East and Yorkshire,10218,4333,612
+2026-09-01,United Lincolnshire Teaching Hospitals NHS Trust,Midlands,17584,11191,1347
+2026-09-01,University Hospitals of Leicester NHS Trust,Midlands,24152,14347,499
+2026-09-01,Maidstone and Tunbridge Wells NHS Trust,South East,21697,15826,686
+2026-09-01,West Hertfordshire Teaching Hospitals NHS Trust,East of England,8453,6176,15
+2026-09-01,East and North Hertfordshire Teaching NHS Trust,East of England,9588,4512,89
+2026-09-01,Stockport NHS Foundation Trust,North West,8875,5574,228
+2026-09-01,Worcestershire Acute Hospitals NHS Trust,Midlands,14684,7755,1062
+2026-09-01,North Cheshire and Mersey NHS Foundation Trust,North West,7511,4125,856
+2026-09-01,Calderdale and Huddersfield NHS Foundation Trust,North East and Yorkshire,16465,14048,41
+2026-09-01,Nottingham University Hospitals NHS Trust,Midlands,13656,6086,979
+2026-09-01,East Sussex Healthcare NHS Trust,South East,12359,8240,215
+2026-09-01,Mid Yorkshire Teaching NHS Trust,North East and Yorkshire,17233,10193,213
+2026-09-01,Sandwell and West Birmingham Hospitals NHS Trust,Midlands,12136,6916,221
+2026-09-01,Blackpool Teaching Hospitals NHS Foundation Trust,North West,9133,4619,505
+2026-09-01,Lancashire Teaching Hospitals NHS Foundation Trust,North West,13030,8827,425
+2026-09-01,County Durham and Darlington NHS Foundation Trust,North East and Yorkshire,12901,7588,52
+2026-09-01,Buckinghamshire Healthcare NHS Trust,South East,9848,6755,164
+2026-09-01,East Lancashire Hospitals NHS Trust,North West,13927,8708,814
+2026-09-01,The Shrewsbury and Telford Hospital NHS Trust,Midlands,11747,5069,1373
+2026-09-01,Imperial College Healthcare NHS Trust,London,12877,7374,0
+2026-09-01,University Hospitals Sussex NHS Foundation Trust,South East,30362,17422,840
