@@ -19,4 +19,3 @@ SQL, Python and Power BI. National data January 2011 to November 2026; trust dat
 ## Data
 NHS England A&E statistics (Open Government Licence v3.0), via [datasets/nhs-ae-waiting-times](https://github.com/datasets/nhs-ae-waiting-times) and [andrewgordon69-sudo/nhs-ae-dashboard](https://github.com/andrewgordon69-sudo/nhs-ae-dashboard).
 
-Built with AI assistance.
