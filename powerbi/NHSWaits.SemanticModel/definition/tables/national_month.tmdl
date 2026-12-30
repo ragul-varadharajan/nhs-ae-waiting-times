@@ -9,7 +9,7 @@ table national_month
 	measure '12h waits' = SUM(national_month[waits_12h])
 		formatString: #,0
 
-	measure 'Attendances' = SUM(national_month[attendances])
+	measure 'Total attendances' = SUM(national_month[attendances])
 		formatString: #,0
 
 	column month

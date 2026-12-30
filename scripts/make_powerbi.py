@@ -37,7 +37,7 @@ def table(name, cols, measures):
     w(f"{m}/definition/tables/{name}.tmdl", "\n".join(out))
 
 table("national_month", [("month","d"),("attendances","n"),("pct_within_4h","n"),("pct_within_4h_type1","n"),("waits_12h","n")],
- [("Within 4h %", "AVERAGE(national_month[pct_within_4h])", "0.0"), ("Major A&E within 4h %", "AVERAGE(national_month[pct_within_4h_type1])", "0.0"), ("12h waits", "SUM(national_month[waits_12h])", "#,0"), ("Attendances", "SUM(national_month[attendances])", "#,0")])
+ [("Within 4h %", "AVERAGE(national_month[pct_within_4h])", "0.0"), ("Major A&E within 4h %", "AVERAGE(national_month[pct_within_4h_type1])", "0.0"), ("12h waits", "SUM(national_month[waits_12h])", "#,0"), ("Total attendances", "SUM(national_month[attendances])", "#,0")])
 table("trust_month", [("month","d"),("trust","s"),("region","s"),("attendances","n"),("within_4h","n"),("waits_12h","n")],
  [("Trust within 4h %", "DIVIDE(SUM(trust_month[within_4h]), SUM(trust_month[attendances])) * 100", "0.0"), ("Trust 12h waits", "SUM(trust_month[waits_12h])", "#,0")])
 def col(t, c): return {"field": {"Column": {"Expression": {"SourceRef": {"Entity": t}}, "Property": c}}, "queryRef": f"{t}.{c}"}
@@ -66,7 +66,7 @@ n="national_month"; t="trust_month"
 visual("overview","slicer","slicer",20,10,400,90,"Date range",{"Values":[col(n,"month")]})
 visual("overview","card1","card",440,10,260,90,"Average % within 4 hours",{"Values":[mea(n,"Within 4h %")]})
 visual("overview","card2","card",720,10,260,90,"12 hour waits",{"Values":[mea(n,"12h waits")]})
-visual("overview","card3","card",1000,10,260,90,"A&E attendances",{"Values":[mea(n,"Attendances")]})
+visual("overview","card3","card",1000,10,260,90,"A&E attendances",{"Values":[mea(n,"Total attendances")]})
 visual("overview","trend","lineChart",20,115,1240,300,"% seen within 4 hours",{"Category":[col(n,"month")],"Y":[mea(n,"Within 4h %"),mea(n,"Major A&E within 4h %")]})
 visual("overview","waits","clusteredColumnChart",20,430,1240,280,"12 hour waits by month",{"Category":[col(n,"month")],"Y":[mea(n,"12h waits")]})
 visual("trusts","region","clusteredBarChart",20,20,500,680,"Major A&E: % within 4 hours by region",{"Category":[col(t,"region")],"Y":[mea(t,"Trust within 4h %")]})

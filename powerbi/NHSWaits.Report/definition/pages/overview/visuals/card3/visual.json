@@ -23,10 +23,10 @@
                       "Entity": "national_month"
                     }
                   },
-                  "Property": "Attendances"
+                  "Property": "Total attendances"
                 }
               },
-              "queryRef": "national_month.Attendances"
+              "queryRef": "national_month.Total attendances"
             }
           ]
         }
