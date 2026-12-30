@@ -3,6 +3,9 @@ SQL, Python and Power BI. National data January 2011 to November 2026; trust dat
 
 ![Trend](images/trend.png)
 
+## Dashboard
+![Power BI dashboard, national trend page](images/dashboard.png)
+
 ## Findings
 - Patients seen within 4 hours fell from 93.0% (2015 average) to 74.8% (2026, January to November). The standard is 95%.
 - 12 hour waits after a decision to admit rose from 8,272 in 2019 to 583,574 in January to November 2026.
